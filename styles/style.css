@@ -3,3 +3,11 @@ header {
     color: grey;
     background-position: 100px;
 }
+
+.menu {
+   background-size: 20px;
+}
+
+.contacto {
+   background-size: 20px;
+}
